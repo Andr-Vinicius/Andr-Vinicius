@@ -1,60 +1,68 @@
-## Olá, tudo bem? Meu nome é Vinicius (25 anos) 😉
+# Olá! Eu sou Vinicius Andrade 👋
 
-<ul>
-  <li>Desenvolvedor Full-Stack Junior💻</li>
-  <li>Graduado em Ciência da Computação 🎓</li>
-  <li>Pós Graduado em Ciência de Dados e IA 🎓</li>
-  <li>Estudando NestJS e Next.js 📚🧠</li>
-</ul>
+### Desenvolvedor Full Stack | Ciência da Computação | Ciência de Dados e IA
 
-<p>Sou apaixonado por tecnologia e computação desde que me conheço por gente. Sou Bacharel em Ciência da Computação e pós-graduado em Ciência de Dados e Inteligência Artificial.
+🎓 Bacharel em Ciência da Computação
+🎓 Pós-graduado em Ciência de Dados e Inteligência Artificial
+💻 Desenvolvedor Full Stack Júnior
+📚 Atualmente aprofundando meus conhecimentos em NestJS e Next.js.
 
-Tenho experiência com desenvolvimento Full Stack, principalmente utilizando Next.js e NestJS, além de conhecimentos em Vue.js, PHP, Java, APIs REST e bancos de dados.
+Sou desenvolvedor com formação em Ciência da Computação e interesse em construir soluções tecnológicas eficientes e escaláveis.
 
-Estou sempre em busca de novos conhecimentos, desafios e oportunidades para transformar ideias em soluções tecnológicas.</p>
+Tenho conhecimentos em desenvolvimento Full Stack, trabalhando com tecnologias como Vue.js, PHP, JavaScript e Java, além do desenvolvimento de APIs REST e integração com bancos de dados.
 
-<ul>
-  <li>Email para contato: vncsandrade01@gmail.com</li>
-  <li>Celular (Whatsapp): (19) 97131-1419</li> 
-<ul>
+Atualmente, estou expandindo meus conhecimentos no ecossistema JavaScript/TypeScript, com foco em NestJS e Next.js, buscando aprimorar minhas habilidades em arquitetura de software e desenvolvimento de aplicações modernas.
 
-  <br><br>
+Estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente e contribuir com projetos que gerem valor.
 
+---
 
-## <div align="center">Status do Github</div>
+## 📊 Estatísticas do GitHub
 
-<div align="center">
-  <img
-    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Andr-Vinicius&layout=compact&theme=dark"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats-eight-theta.vercel.app/api?username=Andr-Vinicius&show_icons=true&theme=dark&include_all_commits=true&count_private=true"
-    height="165"
-  />
-</div>
+\<div align="center">
+&#x20; \<img
+&#x20;   height="165"
+&#x20;   src="[https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Andr-Vinicius&layout=compact&theme=dark](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Andr-Vinicius\&layout=compact\&theme=dark)"
+&#x20;   alt="Linguagens mais utilizadas"
+&#x20; />
+&#x20; \<img
+&#x20;   height="165"
+&#x20;   src="[https://github-readme-stats-eight-theta.vercel.app/api?username=Andr-Vinicius&show_icons=true&theme=dark&include_all_commits=true&count_private=true](https://github-readme-stats-eight-theta.vercel.app/api?username=Andr-Vinicius\&show_icons=true\&theme=dark\&include_all_commits=true\&count_private=true)"
+&#x20;   alt="Estatísticas do GitHub"
+&#x20; />
+\</div>
 
+---
 
-## <div align="center">Ferramentas e tecnologias</div>
+## 🛠️ Tecnologias e ferramentas
 
-<div align="center"> 
-    <img style="width: 4em;" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/nestjs/nestjs-original.svg" />
-    <img style="width: 4em;" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/nextjs/nextjs-original.svg" />
-    <img style="width: 4em;" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/vuejs/vuejs-original.svg" />
-    <img style="width: 4em; margin-left: 2px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-    <img style="width: 4em; margin-left: 2px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-    <img style="width: 4em;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-    <img style="width: 4em; margin-left: 2px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-    <img style="width: 4em; margin-left: 2px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-    <img style="width: 4em; margin-left: 2px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+\<div align="center">
 
+### Linguagens
 
-          
-</div>
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" />
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg)" />
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)" />
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" />
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" />
 
+### Frameworks e bibliotecas
 
-## <div align="center">Redes Sociais</div>
+\<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg)" /> \<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg)" /> \<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg)" /> \<img width="45" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" />
 
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/vncsandrade01/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+\</div>
+
+---
+
+## 🌐 Onde me encontrar
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/vncsandrade01/](https://www.linkedin.com/in/vncsandrade01/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+\</a>
+\<a href="mailto\:vncsandrade01\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />
+\</a>
+
+\</div>
