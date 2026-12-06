@@ -56,10 +56,6 @@ Estou sempre em busca de novos desafios e oportunidades para evoluir profissiona
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="48" height="48" alt="PHP" />
       <br /><sub><b>PHP</b></sub>
     </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
-      <br /><sub><b>Python</b></sub>
-    </td>
   </tr>
   <tr>
     <td align="center" width="110">
@@ -73,10 +69,6 @@ Estou sempre em busca de novos desafios e oportunidades para evoluir profissiona
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
       <br /><sub><b>CSS3</b></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="48" height="48" alt="Sass" />
-      <br /><sub><b>Sass</b></sub>
     </td>
   </tr>
 </table>
@@ -119,10 +111,6 @@ Estou sempre em busca de novos desafios e oportunidades para evoluir profissiona
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" />
       <br /><sub><b>GitHub</b></sub>
-    </td>
-    <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
-      <br /><sub><b>Jupyter</b></sub>
     </td>
   </tr>
 </table>
