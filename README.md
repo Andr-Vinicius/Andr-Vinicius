@@ -1,4 +1,3 @@
-
 # Olá! Eu sou Vinicius Andrade 👋
 
 ### Desenvolvedor Full Stack | Ciência da Computação | Ciência de Dados e IA
@@ -6,11 +5,11 @@
 🎓 Bacharel em Ciência da Computação  
 🎓 Pós-graduado em Ciência de Dados e Inteligência Artificial  
 💻 Desenvolvedor Full Stack Júnior  
-📚 Atualmente aprofundando meus conhecimentos em NestJS e Next.js.
+📚 Atualmente aprofundando meus conhecimentos em NestJS.
 
-Sou desenvolvedor com formação em Ciência da Computação e interesse em construir soluções tecnológicas eficientes e escaláveis.
+Sou desenvolvedor com formação em Ciência da Computação e interesse em construir soluções tecnológicas que agreguem valor à sociedade.
 
-Tenho conhecimentos em desenvolvimento Full Stack, trabalhando com tecnologias como Vue.js, PHP, JavaScript e Java, além do desenvolvimento de APIs REST e integração com bancos de dados.
+Tenho conhecimentos em desenvolvimento Full Stack, trabalhando com tecnologias como Vue.js, PHP, JavaScript e NodeJS, além do desenvolvimento de APIs REST e integração com bancos de dados.
 
 Atualmente, estou expandindo meus conhecimentos no ecossistema JavaScript/TypeScript, com foco em NestJS e Next.js, buscando aprimorar minhas habilidades em arquitetura de software e desenvolvimento de aplicações modernas.
 
@@ -20,16 +19,17 @@ Estou sempre em busca de novos desafios e oportunidades para evoluir profissiona
 
 ## 📊 Estatísticas do GitHub
 
-
 <div align="center">
   <img
-    height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andr-Vinicius&layout=compact&theme=dark"
+    align="top"
+    width="380"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andr-Vinicius&layout=compact&theme=dark&card_width=380&hide_border=true"
     alt="Linguagens mais utilizadas"
   />
   <img
-    height="165"
-    src="https://github-stats-extended.vercel.app/api?username=Andr-Vinicius&show_icons=true&theme=dark&include_all_commits=true&count_private=true"
+    align="top"
+    width="420"
+    src="https://github-stats-extended.vercel.app/api?username=Andr-Vinicius&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true"
     alt="Estatísticas do GitHub"
   />
 </div>
