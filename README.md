@@ -100,20 +100,29 @@ Estou sempre em busca de novos desafios e oportunidades para evoluir profissiona
   </tr>
 </table>
 
-### 🧰 Ferramentas
+### 🗄️ Bancos de dados e Outras ferramentas
 
 <table>
   <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
+      <br /><sub><b>MySQL</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
+      <br /><sub><b>PostgreSQL</b></sub>
+    </td>
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
       <br /><sub><b>Git</b></sub>
     </td>
     <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" />
+      <img src="https://cdn.simpleicons.org/github/white" width="48" height="48" alt="GitHub" />
       <br /><sub><b>GitHub</b></sub>
     </td>
   </tr>
 </table>
+
 
 </div>
 
